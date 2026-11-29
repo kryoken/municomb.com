@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Beyond Clipper — Chrome Extension</title>
+<meta name="description" content="Beyond Clipper is a Chrome extension that saves what you highlight into Beyond memory. Right-click REMEMBER, or press Alt+B. Download it here, direct from municomb.com/beyond." />
+<style>
+  :root { --ink:#101012; --muted:#5a5a62; --line:#e8e8ec; --accent:#1c7a46; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#ffffff; color:var(--ink); font-family:system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:36px 20px 48px; }
+  .center { text-align:center; }
+  .mark { width:56px; height:56px; border-radius:16px; background:#101012; color:#fff; display:grid; place-items:center; font-weight:700; letter-spacing:.05em; font-size:18px; margin:0 auto 16px; }
+  h1 { font-size:42px; margin:0; letter-spacing:.02em; }
+  .tag { display:inline-block; margin:18px 0 0; padding:8px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+  h2 { font-size:32px; line-height:1.15; margin:28px 0 12px; letter-spacing:-.01em; }
+  h3 { font-size:22px; margin:36px 0 8px; }
+  h4 { font-size:17px; margin:22px 0 6px; }
+  p, li { font-size:16px; line-height:1.6; color:#2a2a2e; }
+  p.muted { color:var(--muted); }
+  .lead { font-size:18px; line-height:1.6; color:var(--muted); margin:0 auto; max-width:520px; }
+  .card { margin:24px 0; border:1px solid var(--line); border-radius:20px; padding:20px; background:#f6f6f8; }
+  .card p { font-size:16px; }
+  code { background:#efefF2; border:1px solid var(--line); border-radius:6px; padding:2px 6px; font-size:14px; }
+  ul, ol { padding-left:20px; }
+  .download { display:inline-block; margin:8px 0 4px; padding:14px 28px; border-radius:999px; background:var(--accent); color:#fff; font-size:17px; font-weight:600; text-decoration:none; }
+  .download:hover { background:#16603a; }
+  .version { font-size:14px; color:var(--muted); margin:8px 0 0; }
+  footer { margin-top:36px; border-top:1px solid var(--line); padding-top:16px; color:var(--muted); font-size:14px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="center">
+    <div class="mark">B</div>
+    <h1>Beyond Clipper</h1>
+    <div class="tag">Chrome Extension</div>
+    <h2>Highlight it.<br />Remember it.</h2>
+    <p class="lead">Beyond Clipper saves what you highlight in Chrome into Beyond memory. Right-click REMEMBER, or press Alt+B — the clip lands in Beyond with its page as the citation.</p>
+  </div>
+
+  <div class="card center">
+    <h3 style="margin-top:0;">Download the extension</h3>
+    <p><a class="download" href="/beyond/beyond-clipper-0.2.2.zip">Download Beyond Clipper v0.2.2</a></p>
+    <p class="version">Version 0.2.2 &middot; November 29, 2026 &middot; ZIP, 8.5 KB &middot; Chrome, manual install (not on the Chrome Web Store yet)</p>
+  </div>
+
+  <h3>Install it</h3>
+  <p class="muted">Chrome does not install this from a store yet, so it loads unpacked. It takes a minute.</p>
+  <ol>
+    <li><strong>Download and unzip</strong> the file above. You get a folder called <code>beyond-clipper-0.2.2</code> with the extension inside.</li>
+    <li><strong>In Chrome, open <code>chrome://extensions</code>.</strong></li>
+    <li><strong>Turn on Developer mode</strong> (the switch, top right).</li>
+    <li><strong>Click "Load unpacked"</strong> and pick the unzipped <code>beyond-clipper-0.2.2</code> folder.</li>
+    <li><strong>Sign in with Google</strong> when the extension asks. It uses your Google login to save clips to Beyond — nothing else is read or stored.</li>
+  </ol>
+
+  <h3>How it works</h3>
+  <ul>
+    <li><strong>Right-click REMEMBER:</strong> highlight text on any page, right-click, choose REMEMBER. The clip saves to Beyond with the page URL as its citation.</li>
+    <li><strong>Alt+B:</strong> the keyboard way to do the same thing — highlight, press Alt+B, it saves. Useful when a page hijacks the right-click menu.</li>
+    <li><strong>On-page confirmation:</strong> a small toast on the page tells you it saved ("Remembered") or that it could not ("Couldn't save"). No silent drops.</li>
+    <li><strong>Ingest-only:</strong> the extension can write clips, never read memories back.</li>
+  </ul>
+
+  <h3>What you need</h3>
+  <p>The extension saves to a Beyond server. It is built for a Beyond server on your own network. If you do not have Beyond running, the extension will tell you it could not save — it will not pretend otherwise.</p>
+
+  <div class="card">
+    <p><strong>Source.</strong><br />
+    The extension lives in the Beyond repo (<code>kryoken/beyond</code>, <code>extension/</code>). This download is the same code, packaged from Beyond main.</p>
+  </div>
+
+  <footer>
+    <p>Beyond Clipper is part of Beyond, the shared working memory for the MUNIComb mesh. This page does not describe mesh, network, or token systems.</p>
+  </footer>
+</div>
+</body>
+</html>
